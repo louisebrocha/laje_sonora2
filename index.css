@@ -131,5 +131,100 @@ width: 9ch;
 
 .botao:hover {
     background: var(--caixa-dagua);
+}
 
+.secao {
+    margin-top: 96px;
+}
+
+.titulo-secao{
+    font-size: 64px;
+    margin-bottom: 32px;
+}
+
+.cards{
+    display: flex;
+    padding: 24px;
+    background: var(--branco);
+    border: 3px solid var(--tinta);
+    flex: 1 1 340px;
+    flex-wrap: wrap;
+}
+
+.card .foto {
+    height: 170px;
+}
+
+.foto {
+    background: var(--concreto-escuro);
+}
+
+.foto-azul {
+    background: var(--caixa-dagua);
+}
+
+.foto-amarela {
+    background:var(--fita) ;
+}
+
+.foto-tinta {
+    background: var(--tinta);
+}
+
+.card-texto {
+    padding: 24px;
+}
+
+.card h3 {
+    font-size: 36px;
+    margin-bottom: 12px;
+
+}
+
+.card-info {
+margin-top: 20px;
+padding-top: 16px;
+border-top: 2px solid var(--concreto-escuro);
+font-weight: 600 15px;
+
+}
+
+.passos {
+ border-top: 6px solid var(--tinta);
+ padding-top: 20px;
+
+}
+
+.passo-numero {
+font-family: var(--fonte-cartaz);
+font-size: 96px;
+font-weight: 900;
+line-height: 1;
+color: var(--caixa-dagua);
+}
+
+.passo h3 {
+    margin-top: 8px;
+    margin-block: 12px;
+     font-size: 32px;
+
+}
+
+.rodape{
+    margin-top: 120px;
+    background: var(--tinta);
+    color: var(--concreto);
+    padding: 56px;
+
+}
+
+.rodape-colunas {
+
+}
+
+.rodape h4 {
+    font-family: var(--fonte-cartaz) 28px;
+    color: var(--fita);
+    margin-bottom: 12px;
+    
 }
