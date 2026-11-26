@@ -28,7 +28,6 @@ body {
 
 a {
     color: inherit;
-    text-decoration: none;
 }
 
 
@@ -65,17 +64,19 @@ text-decoration: none;
     gap: 36px;
 }
 
-.menu a:hover {
+.menu a {
 font-weight: 600;
 text-decoration: none;
-padding: 4px;
+padding-bottom: 4px;
 border-bottom: 4px solid transparent;
+}
+ 
+.menu a:hover {
 border-bottom-color: var(--tinta);
 
 }
 
 .menu a.atual {
-    text-decoration: none;
 border-bottom-color: var(--fita);
 }
 
@@ -96,10 +97,10 @@ border-bottom-color: var(--fita);
     flex: 2;
 }
 
-.cartaz-principal h1 {
+h1{ 
 font-size: 132px;
 width: 9ch;
-}
+}   
 
 .cartaz-lateral {
     background: var(--fita);
@@ -111,7 +112,7 @@ width: 9ch;
     align-items: flex-start;
 }
 
-.cartaz-lateral p {
+ p {
     font-size: 22px;
     font-weight: 600;
     line-height: 1.3;
@@ -122,6 +123,7 @@ width: 9ch;
     color: var(--branco);
     font-weight: 700;
     text-decoration: none;
+    display: inline-block;
     padding-top: 16px 28px;
     border: none;
     font-family: var(--fonte-texto);
@@ -144,11 +146,14 @@ width: 9ch;
 
 .cards{
     display: flex;
-    padding: 24px;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.card{
     background: var(--branco);
     border: 3px solid var(--tinta);
     flex: 1 1 340px;
-    flex-wrap: wrap;
 }
 
 .card .foto {
@@ -182,17 +187,26 @@ width: 9ch;
 }
 
 .card-info {
+ display: flex;   
 margin-top: 20px;
 padding-top: 16px;
 border-top: 2px solid var(--concreto-escuro);
-font-weight: 600 15px;
+font-weight: 600;
+font-size: 15px;
+justify-content: space-between;
 
 }
 
-.passos {
+.passos{
+    display: flex;
+    gap: 24px;
+}
+
+
+.passo {
  border-top: 6px solid var(--tinta);
  padding-top: 20px;
-
+flex: 1;
 }
 
 .passo-numero {
@@ -204,26 +218,31 @@ color: var(--caixa-dagua);
 }
 
 .passo h3 {
-    margin-top: 8px;
-    margin-block: 12px;
+    margin-block:8px 12px;
      font-size: 32px;
 
 }
 
 .rodape{
     margin-top: 120px;
-    background: var(--tinta);
+    background-color: var(--tinta);
     color: var(--concreto);
-    padding: 56px;
+    padding-block: 56px;
 
 }
 
 .rodape-colunas {
+display: flex;
+gap: 40px;
+}
 
+.rodape-coluna{
+    flex: 1;
 }
 
 .rodape h4 {
-    font-family: var(--fonte-cartaz) 28px;
+    font-family: var(--fonte-cartaz);
+    font-size: 28px;
     color: var(--fita);
     margin-bottom: 12px;
     
